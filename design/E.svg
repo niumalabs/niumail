@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="#2059ce">
+  <path opacity=".64" d="M3 13L13 19V40H8Q3 40 3 35Z"/>
+  <path opacity=".84" d="M45 13L35 19V40H40Q45 40 45 35Z"/>
+  <path d="M3 15V13C3 8 8 6 12 9L24 19L36 9C40 6 45 8 45 13V15L27 30Q24 32.5 21 30Z"/>
+  <path opacity=".38" d="M16 30L24 36L32 30V40H16Z"/>
+</svg>

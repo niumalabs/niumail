@@ -1,0 +1,42 @@
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
+
+# Private workspace, credentials, messages and backups
+.niumail/
+.env*
+.npmrc
+.netrc
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.sqlite*
+*.db
+*.db-*
+*.nmbackup*
+*.eml
+*.emlx
+*.mbox
+*.msg
+*.pst
+*.ost
+
+# Desktop builds, packaged apps and archives
+/release/
+*.app/
+*.zip
+*.dmg
+*.pkg
+*.tar.gz
+
+# Reproducible examples and brand previews
+/demo/*.docx
+/demo/*.xlsx
+/design/*.html
+/design/*.png
